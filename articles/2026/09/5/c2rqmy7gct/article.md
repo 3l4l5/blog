@@ -2,7 +2,7 @@
 title: はじめての記事
 date: 2026-09-05T20:01:08.532315+09:00
 description: "はじめまして"
-categories: その他
+categories: life
 tagas:
     - ブログ
     - 私生活

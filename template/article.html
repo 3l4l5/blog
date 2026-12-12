@@ -8,40 +8,58 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="オクラブログ: {{ .Title }}">
     <link rel="icon" href="/assets/favicon.ico">
-    <!-- <meta name="twitter:description" content="記事の説明"> -->
-    <!-- <meta name="twitter:image" content="https://example.com/images/ogp.png"> -->
   </head>
   <body>
-    <div class="m-3">
-      <div class="text-zinc-600 text-s mb-4 underline">
-        <a href="/"> ＜ topへ戻る</a>
-      </div>
-      <div>
-        <div class="text-zinc-600 text-sm">
-          <p>{{ .Date }}</p>
-        </div>
-        <div class="font-bold text-3xl">
-          <h1 class="">{{ .Title }}</h1>
-        </div>
-      </div>
-
-      <!-- ブログ本文 -->
-      <div class="py-5">
-        <article class="prose">{{ .Content }}</article>
-      </div>
-      <div class="pt-5">
-        <hr class="h-px my-8" />
-        <p class="text-zinc-600 text-sm">タグ:</p>
-        <div class="flex pb-5 pt-2">
-          {{ range .Tags }}
-          <div class="p-1 px-2 mx-1 border-black rounded-sm border text-sm">
-            {{ . }}
+    <div class="min-h-screen bg-white bg-[linear-gradient(to_right,#99cccc_1px,transparent_1px),linear-gradient(to_bottom,#99cccc_1px,transparent_1px)] bg-[size:15px_15px]">
+      <div class="bg-[#006a6c]">
+        <div class="text-zinc-100 text-lg mb-4 font-bold">
+          <div class="p-2">
+            <a href="/"> オクラブログ </a>
           </div>
-          {{ end }}
         </div>
-        <div class="text-zinc-600 text-s mb-4 underline">
-          <a href="/"> ＜ topへ戻る</a>
+      </div>
+      <div class="mx-2 text-[#006a6c]">
+        <div class="mx-auto max-w-4xl sm:px-4">
+          <div class="border-2 border-[#006a6c] rounded-2xl p-3 bg-white shadow-lg">
+            <div class="text-zinc-600 text-sm">
+              <p>{{ .Date }}</p>
+            </div>
+            <div class="font-bold text-3xl">
+              <h1 class="">{{ .Title }}</h1>
+            </div>
+
+            <div class="">
+              {{ range .Tags }}
+              <div class="mx-1 text-sm">
+                # {{ . }}
+              </div>
+              {{ end }}
+            </div>
+          </div>
+
+          <!-- ブログ本文 -->
+          <div class="py-5">
+            <div class="border-2 border-[#006a6c] rounded-2xl p-3 break-words bg-white shadow-lg">
+              <article class="
+                prose
+                max-w-none
+                break-words
+                [--tw-prose-body:#006a6c]
+                [--tw-prose-headings:#006a6c]
+                [--tw-prose-bold:#006a6c]
+                [--tw-prose-links:#006a6c]
+                [--tw-prose-quotes:#006a6c]
+                [--tw-prose-bullets:#006a6c]
+                [--tw-prose-counters:#006a6c]
+              ">{{ .Content }}</article>
+            </div>
+          </div>
         </div>
+      </div>
+    </div>
+    <div class="bg-[#006a6c]">
+      <div class="text-zinc-100 text-sunderline p-1">
+        <a href="/"> ＜ topへ戻る</a>
       </div>
     </div>
   </body>

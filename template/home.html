@@ -16,58 +16,66 @@
 
   </head>
   <body>
-    <div class="p-2">
-      <div>
-        <h1 class="text-3xl font-bold">オクラのホームページ</h1>
-      </div>
-      <div class="pt-2">
-        <h2 class="text-xl font-bold">Profile</h2>
-      </div>
-      <div class="border rounded-md m-2 p-2">
-        <div class="flex flex-col sm:flex-row py-2">
-          <div class="p-4">
-            <img
-              class="w-24 h-24 rounded-full object-cover"
-              src="https://pbs.twimg.com/profile_images/2031758129734803456/IHBZ_mkL_400x400.jpg"
-            />
-          </div>
-          <div>
-            <p>なまえ: Ryusei Ohkura</p>
-            <p>お仕事: ソフトウェアエンジニア</p>
-            <p class="underline text-blue-600">
-              <a href="https://x.com/3l4I5" target="_blank">🪿Twitter</a>
-            </p>
-            <p class="underline text-blue-600">
-              <a href="https://github.com/3l4l5" target="_blank">🐈GitHub</a>
-            </p>
-            <p class="underline text-blue-600">
-              <a href="https://speakerdeck.com/3l4l5" target="_blank"
-                >🪧Speaker Deck</a
-              >
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="pt-2">
-        <div>
-          <h2 class="text-xl font-bold">Blogs</h2>
-        </div>
-        <div class="pt-3">
-          {{ range .Articles}}
-          <div class="border rounded-md m-2 p-2">
-            <div class="text-zinc-600 text-xs">{{ .Date }}</div>
-            <div class="underline text-blue-600">
-              <a href="{{ .Path }}">{{ .Title }}</a>
-            </div>
-            <div class="text-sm">
-              {{range .Tags }}
-              <span class="inline-block bg-stale-100 rounded-md pr-1 mr-1 underline"># {{ . }}</span>
-              {{ end }}
+    <div class="min-h-screen bg-white bg-[linear-gradient(to_right,#99cccc_1px,transparent_1px),linear-gradient(to_bottom,#99cccc_1px,transparent_1px)] bg-[size:15px_15px] text-[#006a6c]">
+      <div class="">
+        <div class="bg-[#006a6c]">
+          <div class="text-zinc-100 text-lg mb-4 font-bold">
+            <div class="p-2">
+              <a href="/"> オクラブログ </a>
             </div>
           </div>
-          {{ end }}
+        </div>
+      <div class="px-2">
+        <div class="mx-auto max-w-4xl sm:px-4 py-2">
+          <div class="border-2 rounded-md border-[#006a6c] bg-white">
+            <div class="px-2 py-4">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <div class="">
+                <img
+                  class="w-24 h-24 rounded-full object-cover"
+                  src="https://pbs.twimg.com/profile_images/2031758129734803456/IHBZ_mkL_400x400.jpg"
+                />
+              </div>
+              <div class="my-auto">
+                <p>なまえ: Ryusei Ohkura</p>
+                <p>お仕事: ソフトウェアエンジニア</p>
+                <div class="flex gap-2">
+                  <p class="underline">
+                    <a href="https://x.com/3l4I5" target="_blank">🪿Twitter</a>
+                  </p>
+                  <p class="underline">
+                    <a href="https://github.com/3l4l5" target="_blank">🐈GitHub</a>
+                  </p>
+                  <p class="underline">
+                    <a href="https://speakerdeck.com/3l4l5" target="_blank"
+                      >🪧Speaker Deck</a
+                    >
+                  </p>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-2 mx-auto max-w-4xl sm:px-4">
+          <div class="">
+            {{ range .Articles}}
+            <div class="border-2 border-[#006a6c] rounded-md my-2 p-2 bg-white">
+              <div class="text-xs">{{ .Date }}</div>
+              <div class="underline font-bold">
+                <a href="{{ .Path }}">{{ .Title }}</a>
+              </div>
+              <div class="text-sm">
+                {{range .Tags }}
+                <span class="inline-block bg-stale-100 rounded-md pr-1 mr-1"># {{ . }}</span>
+                {{ end }}
+              </div>
+            </div>
+            {{ end }}
+          </div>
         </div>
       </div>
+    </div>
     </div>
   </body>
 </html>

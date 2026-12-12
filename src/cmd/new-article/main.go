@@ -49,7 +49,7 @@ func createArticleTemplate() (string, error) {
 	metadata := lib.ArticleMetaData{
 		Title:      "タイトル",
 		Date:       time.Now(),
-		Categories: "tech",
+		Categories: "tech | life | report",
 		Tags:       []string{"tag1", "tag2"},
 		Publish:    false,
 	}

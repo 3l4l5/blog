@@ -8,9 +8,9 @@ tagas:
 publish: true
 ---
 
-エンジニア向けコミュニティの作り方・続け方・参加の仕方 Advent Calendar 2026 17日目の記事です！
+[エンジニア向けコミュニティの作り方・続け方・参加の仕方 Advent Calendar 2026](https://adventar.org/calendars/12766) 17日目の記事です！
 
-![adventar.png](./images/adventar.png)
+[![adventar.png](./images/adventar.png)](https://adventar.org/calendars/12766)
 
 ## 埼京.devの作り方
 

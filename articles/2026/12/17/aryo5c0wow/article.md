@@ -10,7 +10,7 @@ publish: false
 
 ## 埼京.devの作り方
 
-### まずさいきょうの仲間をあつめます（9/7)
+### まずさいきょうの仲間をあつめます（9/7）
 
 ![start](./images/start.jpg)
 
@@ -18,7 +18,7 @@ publish: false
 
 [sai-kyo.dev](https://sai-kyo.dev)
 
-まだ何もないです
+いまだに何もないです
 
 ### さいきょうの場所を探します（8
 
